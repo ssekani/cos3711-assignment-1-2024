@@ -32,7 +32,7 @@ A GUI application that identifies and highlights telephone numbers and email add
 
 ## Project Status
 
-Individual question implementations are at different stages of completion.
+Individual question implementations are in completion.
 
 ## Academic Context
 
